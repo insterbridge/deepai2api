@@ -1,0 +1,15 @@
+[Unit]
+Description=deepai2api (DeepAI OpenAI-compatible API)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=@CHECKOUT_DIR@
+ExecStart="@NODE_EXECUTABLE@" "@CHECKOUT_DIR@/bin/deepai2api.mjs" serve --idle-exit-ms 60000
+ExecReload=/bin/kill -HUP $MAINPID
+Environment=DEEPAI2API_IDLE_EXIT_MS=60000
+Restart=on-failure
+RestartSec=2
+
+# No [Install]: started on demand by deepai2api.socket.

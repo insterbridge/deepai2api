@@ -1,0 +1,24 @@
+{
+  "name": "omp-deepai2api",
+  "version": "0.1.0",
+  "description": "omp extension that connects to deepai2api and shows DeepAI Theos credits and model rates",
+  "type": "module",
+  "files": [
+    "src/",
+    "README.md"
+  ],
+  "omp": {
+    "extensions": [
+      "./src/index.js"
+    ]
+  },
+  "keywords": [
+    "omp-plugin",
+    "extension",
+    "deepai",
+    "deepai2api",
+    "theos",
+    "provider"
+  ],
+  "license": "MIT"
+}

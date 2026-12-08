@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Environment credentials (keep the shareable template)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Local application credentials and state
+/config.json
+/config.json.*.tmp
+/usage-cache.json
+/usage-cache.json.*.tmp
+/machine-id
+/deepai-models.json
+/deepai-models.json.*.tmp
+/deepai-footer.json
+/deepai-footer.json.*.tmp
+/.config/deepai2api/
+
+# Editor and operating-system files
+/.idea/
+/.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Private keys and credential containers
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519

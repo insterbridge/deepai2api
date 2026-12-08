@@ -1,0 +1,30 @@
+{
+  "name": "deepai2api",
+  "version": "0.1.0",
+  "description": "OpenAI-compatible API server for DeepAI Code models",
+  "type": "module",
+  "bin": {
+    "deepai2api": "bin/deepai2api.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node bin/deepai2api.mjs serve",
+    "login": "node bin/deepai2api.mjs login",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "deepai",
+    "openai",
+    "api",
+    "proxy",
+    "llm"
+  ],
+  "license": "MIT"
+}
